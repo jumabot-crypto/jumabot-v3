@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  trading-bot:
+    build: .
+    restart: always
+    env_file: .env
+    volumes:
+      - ./state.json:/app/state.json
+      - ./trading.md:/app/trading.md
+      - ./logs:/app/logs
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

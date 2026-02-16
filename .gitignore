@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Bot state & cache (regenerated at runtime)
+state.json
+cache/
+
+# Environment / secrets
+.env
+*.pem
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+bot.log
+bot.py.bak
+state.json
+__pycache__/
+cache/
